@@ -7,7 +7,8 @@ Predict whether the stock price will go up or down the next day based on histori
 
 ## Tech Stack
 - Python
-- Pandas, NumPy
+- Pandas
+- NumPy
 - Matplotlib
 - Scikit-learn
 - Random Forest
@@ -19,12 +20,6 @@ Predict whether the stock price will go up or down the next day based on histori
 - Random Forest classification model
 - Model evaluation and visualization
 - Model persistence using joblib
-
-## How It Works
-1. Fetches historical stock data
-2. Creates technical indicators (MA, returns)
-3. Trains a Random Forest classifier
-4. Predicts next-day stock movement
 
 ## How to Run
 1. Clone the repository
